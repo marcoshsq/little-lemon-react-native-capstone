@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+# Preserve upstream license text verbatim, including its original whitespace.
+docs/licenses/*.txt -whitespace

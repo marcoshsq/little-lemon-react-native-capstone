@@ -1,0 +1,118 @@
+<svg width="1234" height="1243" viewBox="0 0 1234 1243" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1234" height="1243" fill="#F5F5F5"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="26" font-weight="bold" letter-spacing="0em"><tspan x="40" y="59.645">LITTLE LEMON / MOBILE WIREFRAMES</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="40" y="102.655">01 Onboard &#x2192; 02 Browse menu &#x2192; 03 Edit profile &#x2192; Save / Discard / Log out</tspan></text>
+<g clip-path="url(#clip0_2_13)">
+<rect x="40.5" y="130.5" width="357" height="621" rx="23.5" fill="white"/>
+<rect x="40.5" y="130.5" width="357" height="621" rx="23.5" stroke="#777777"/>
+<rect width="326" height="48" transform="translate(57 147)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="73" y="175.655">LITTLE LEMON</tspan></text>
+<rect width="326" height="228" transform="translate(57 205)" fill="#F2F2F2"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="30" font-weight="bold" letter-spacing="0em"><tspan x="73" y="248.475">Little Lemon</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="20" letter-spacing="0em"><tspan x="73" y="284.15">Chicago</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="73" y="311.655">Family-owned Mediterranean restaurant.&#10;</tspan><tspan x="73" y="327.655">Traditional recipes, a modern twist.</tspan></text>
+<rect width="294" height="76" transform="translate(73 341)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="153" y="367.99">Restaurant / food image</tspan></text>
+<rect width="326" height="292" transform="translate(57 443)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="22" font-weight="bold" letter-spacing="0em"><tspan x="73" y="479.315">Welcome to the table</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="73" y="507.655">First name *</tspan></text>
+<rect x="73.5" y="521.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="73.5" y="521.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="86" y="546.655">First name</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="73" y="585.655">Email *</tspan></text>
+<rect x="73.5" y="599.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="73.5" y="599.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="86" y="624.655">Email address</tspan></text>
+<rect x="73" y="651" width="294" height="44" rx="6" fill="#DDDDDD"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="131" y="677.655">Next &#x2014; enabled when valid</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="73" y="715.99">Profile saved locally</tspan></text>
+<rect x="438.5" y="130.5" width="357" height="1038" rx="23.5" fill="white"/>
+<rect x="438.5" y="130.5" width="357" height="1038" rx="23.5" stroke="#777777"/>
+<rect width="326" height="71" transform="translate(455 147)" fill="#EEEEEE"/>
+<text fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="11" font-weight="bold" letter-spacing="0em"><tspan x="471" y="173.158">01 HEADER</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="471" y="198.655">LITTLE LEMON                Profile</tspan></text>
+<rect width="326" height="303" transform="translate(455 228)" fill="#F2F2F2"/>
+<text fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="11" font-weight="bold" letter-spacing="0em"><tspan x="471" y="254.158">02 HERO SECTION</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="30" font-weight="bold" letter-spacing="0em"><tspan x="471" y="294.475">Little Lemon</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="20" letter-spacing="0em"><tspan x="471" y="330.15">Chicago</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="471" y="357.655">Family-owned Mediterranean restaurant.&#10;</tspan><tspan x="471" y="373.655">Traditional recipes, a modern twist.</tspan></text>
+<rect width="294" height="76" transform="translate(471 387)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="551" y="413.99">Restaurant / food image</tspan></text>
+<rect x="471.5" y="473.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="471.5" y="473.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="484" y="498.655">Search dishes or ingredients</tspan></text>
+<rect width="326" height="132" transform="translate(455 541)" fill="white"/>
+<text fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="11" font-weight="bold" letter-spacing="0em"><tspan x="471" y="567.158">03 MENU BREAKDOWN</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="471" y="601.98">Our menu</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="13" font-weight="bold" letter-spacing="0em"><tspan x="471" y="629.823">Starters &#xb7; Mains &#xb7; Desserts &#xb7; Drinks</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="471" y="653.99">Selectable category filters</tspan></text>
+<rect width="326" height="399" transform="translate(455 683)" fill="white"/>
+<text fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="11" font-weight="bold" letter-spacing="0em"><tspan x="471" y="709.158">04 FOOD MENU LIST</tspan></text>
+<rect x="471.5" y="722.5" width="293" height="99" fill="white"/>
+<rect x="471.5" y="722.5" width="293" height="99" stroke="#CCCCCC"/>
+<rect width="200" height="71" transform="translate(472 735)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="480" y="749.82">Dish name</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="480" y="776.655">Short description</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="480" y="802.655">$12.99</tspan></text>
+<rect width="74" height="80" transform="translate(684 735)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="694" y="761.99">Photo</tspan></text>
+<rect x="471.5" y="832.5" width="293" height="99" fill="white"/>
+<rect x="471.5" y="832.5" width="293" height="99" stroke="#CCCCCC"/>
+<rect width="200" height="71" transform="translate(472 845)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="480" y="859.82">Dish name</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="480" y="886.655">Short description</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="480" y="912.655">$12.99</tspan></text>
+<rect width="74" height="80" transform="translate(684 845)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="694" y="871.99">Photo</tspan></text>
+<rect x="471.5" y="942.5" width="293" height="99" fill="white"/>
+<rect x="471.5" y="942.5" width="293" height="99" stroke="#CCCCCC"/>
+<rect width="200" height="71" transform="translate(472 955)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="480" y="969.82">Dish name</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="480" y="996.655">Short description</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="480" y="1022.65">$12.99</tspan></text>
+<rect width="74" height="80" transform="translate(684 955)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="694" y="981.99">Photo</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="471" y="1062.99">Vertically scrollable menu</tspan></text>
+<rect width="326" height="60" transform="translate(455 1092)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="471" y="1118.99">Loading &#xb7; Empty + clear filters&#10;</tspan><tspan x="471" y="1132.99">Cache error + offline menu + retry</tspan></text>
+<rect x="836.5" y="130.5" width="357" height="771" rx="23.5" fill="white"/>
+<rect x="836.5" y="130.5" width="357" height="771" rx="23.5" stroke="#777777"/>
+<rect width="326" height="48" transform="translate(853 147)" fill="#EEEEEE"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="869" y="175.655">Back       LITTLE LEMON       Avatar</tspan></text>
+<rect width="326" height="293" transform="translate(853 205)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="869" y="242.98">Personal information</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="13" font-weight="bold" letter-spacing="0em"><tspan x="869" y="270.823">Avatar: choose / change / remove</tspan></text>
+<rect x="869.5" y="284.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="869.5" y="284.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="882" y="309.655">First name *</tspan></text>
+<rect x="869.5" y="336.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="869.5" y="336.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="882" y="361.655">Last name</tspan></text>
+<rect x="869.5" y="388.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="869.5" y="388.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="882" y="413.655">Email *</tspan></text>
+<rect x="869.5" y="440.5" width="293" height="41" rx="5.5" fill="white"/>
+<rect x="869.5" y="440.5" width="293" height="41" rx="5.5" stroke="#888888"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="882" y="465.655">Phone number</tspan></text>
+<rect width="326" height="159" transform="translate(853 508)" fill="white"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="869" y="542.15">Email notifications</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="869" y="569.655">Toggle: Order statuses</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="869" y="595.655">Toggle: Password changes</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="869" y="621.655">Toggle: Special offers</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" letter-spacing="0em"><tspan x="869" y="647.655">Toggle: Newsletters</tspan></text>
+<rect width="326" height="208" transform="translate(853 677)" fill="white"/>
+<rect x="869" y="693" width="294" height="44" rx="6" fill="#DDDDDD"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="969.5" y="719.655">Save Changes</tspan></text>
+<rect x="869" y="747" width="294" height="44" rx="6" fill="#DDDDDD"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="959.5" y="773.655">Discard Changes</tspan></text>
+<rect x="869" y="801" width="294" height="44" rx="6" fill="#DDDDDD"/>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="942" y="827.655">Log Out &#x2014; clear profile</tspan></text>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="869" y="865.99">Back with unsaved changes: confirm</tspan></text>
+</g>
+<text fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Karla" font-size="12" letter-spacing="0em"><tspan x="40" y="1203.99">Grayscale structure study &#xb7; Editable text, reusable inputs, buttons and menu items &#xb7; Native stack navigation</tspan></text>
+<defs>
+<clipPath id="clip0_2_13">
+<rect width="1154" height="1039" fill="white" transform="translate(40 130)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Little Lemon",
+    "slug": "little-lemon-capstone",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#495E57"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.littlelemon.capstone"
+    },
+    "android": { "package": "com.littlelemon.capstone", "permissions": [] },
+    "web": { "favicon": "./assets/icon.png" },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a profile picture for Little Lemon.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
